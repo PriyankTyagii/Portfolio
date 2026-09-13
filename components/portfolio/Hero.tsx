@@ -26,13 +26,13 @@ export default function Hero() {
         </div>
 
         <p className="text-sm leading-relaxed text-muted-foreground sm:text-lg max-w-xl">
-          I am a <Highlight color="rose">full-stack developer</Highlight> and{" "}
+          I&apos;m a <Highlight color="rose">full-stack developer</Highlight> and{" "}
           <Highlight color="blue" delay={0.15}>
             AI-native engineer
           </Highlight>{" "}
-          with experience on Next.js/React frontends, FastAPI backends, LLM agents, and RAG
-          pipelines. I also have experience building voice AI pipelines, developer tools, and
-          contributing to open-source projects.
+          who turns ideas into production-grade AI products — from Next.js/React frontends to
+          FastAPI backends, LLM agents, and RAG pipelines. I also build voice AI pipelines,
+          developer tools, and contribute to open-source projects.
         </p>
       </section>
     </Reveal>
