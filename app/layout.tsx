@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: 'Priyank Tyagi | Developer',
   description:
-    'Full-stack developer and AI engineer with experience in frontend, backend, and AI integrations.',
+    'Full-stack developer and AI-native engineer with experience in frontend, backend, and AI integrations.',
   generator: 'Next.js',
   alternates: {
     canonical: '/',
@@ -34,14 +34,14 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Priyank Tyagi | Developer',
-    description: 'Full-stack developer and AI engineer with experience in frontend, backend, and AI integrations.',
+    description: 'Full-stack developer and AI-native engineer with experience in frontend, backend, and AI integrations.',
     type: 'website',
     url: SITE_URL,
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Priyank Tyagi | Developer',
-    description: 'Full-stack developer and AI engineer with experience in frontend, backend, and AI integrations.',
+    description: 'Full-stack developer and AI-native engineer with experience in frontend, backend, and AI integrations.',
   },
 }
 

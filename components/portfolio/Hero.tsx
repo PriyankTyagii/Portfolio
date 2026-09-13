@@ -28,7 +28,7 @@ export default function Hero() {
         <p className="text-sm leading-relaxed text-muted-foreground sm:text-lg max-w-xl">
           I am a <Highlight color="rose">full-stack developer</Highlight> and{" "}
           <Highlight color="blue" delay={0.15}>
-            AI engineer
+            AI-native engineer
           </Highlight>{" "}
           with experience on Next.js/React frontends, FastAPI backends, LLM agents, and RAG
           pipelines. I also have experience building voice AI pipelines, developer tools, and
