@@ -147,6 +147,19 @@ export const GITHUB_USERNAME = "PriyankTyagii"
 export const EXPERIENCE = [
   {
     role: "Full Stack Developer",
+    company: "Peak Routine",
+    logo: "/logos/peak-routine.png",
+    location: "Remote",
+    accent: "#38bdf8",
+    period: "Mar 2026 — Present",
+    points: [
+      "Boosted user engagement by 250% by designing and shipping a conversion-focused React/Next.js landing page, turning product positioning into a fast, responsive UI with clear calls-to-action.",
+      "Raised user retention from 20% to 45% by building a gamification system end to end — Spring Boot backend and Dart/Flutter iOS frontend — with streaks, rewards, and progress tracking that reinforce daily habits.",
+      "Engineered a health-correlation feature that models user metrics as a graph of nodes and surfaces relationships between them (e.g., sleep, activity, nutrition), turning raw tracking data into personalized, actionable insights.",
+    ],
+  },
+  {
+    role: "Full Stack Developer",
     company: "AgroLogi Technologies",
     logo: "/logos/agrologi.png",
     location: "Remote",
