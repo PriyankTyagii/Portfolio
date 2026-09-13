@@ -84,7 +84,7 @@ export const PROJECTS = [
     github: "https://github.com/PriyankTyagii/AI-Assessment-Creator",
     status: "Live",
     accent: "#2dd4bf",
-    thumb: null as string | null,
+    thumb: "/ai-assessment-creator.png" as string | null,
   },
   {
     index: "03",
