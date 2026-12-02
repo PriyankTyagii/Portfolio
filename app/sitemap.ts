@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { execSync } from 'child_process'
 import { SITE_URL } from '@/lib/site'
+import { PROJECT_DETAILS } from '@/components/portfolio/projectDetails'
 
 function lastGitCommitDate(path: string): Date {
   try {
@@ -29,6 +30,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.8,
     },
+    ...PROJECT_DETAILS.map((d) => ({
+      url: `${SITE_URL}/projects/${d.slug}`,
+      lastModified: lastGitCommitDate('components/portfolio/projectDetails.ts'),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
     {
       url: `${SITE_URL}/privacy`,
       lastModified: lastGitCommitDate('app/privacy/page.tsx'),

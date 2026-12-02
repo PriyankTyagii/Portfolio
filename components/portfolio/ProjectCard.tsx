@@ -1,11 +1,13 @@
 "use client"
 
-import { Github, ExternalLink } from "lucide-react"
+import Link from "next/link"
+import { Github, ExternalLink, ArrowUpRight } from "lucide-react"
 import { PROJECTS } from "./data"
 
 export type Project = (typeof PROJECTS)[number]
 
 export default function ProjectCard({ p }: { p: Project }) {
+  const slug = p.slug
   return (
     <div className="group relative flex flex-col overflow-hidden rounded-xl border border-border bg-card shadow-sm transition-all hover:shadow-md hover:border-zinc-300 dark:hover:border-zinc-700">
       <span className="border-beam" aria-hidden />
@@ -33,7 +35,15 @@ export default function ProjectCard({ p }: { p: Project }) {
 
       <div className="flex flex-1 flex-col p-4 sm:p-5">
         <div className="flex flex-col gap-1">
-          <h3 className="font-semibold text-foreground text-base tracking-tight">{p.name}</h3>
+          <h3 className="font-semibold text-foreground text-base tracking-tight">
+            {slug ? (
+              <Link href={`/projects/${slug}`} className="hover:underline">
+                {p.name}
+              </Link>
+            ) : (
+              p.name
+            )}
+          </h3>
           <p className="text-xs text-muted-foreground leading-relaxed line-clamp-4 min-h-[72px]">{p.desc}</p>
         </div>
 
@@ -48,7 +58,17 @@ export default function ProjectCard({ p }: { p: Project }) {
           ))}
         </div>
 
-        <div className="mt-auto pt-5 flex items-center gap-3">
+        <div className="mt-auto pt-5 flex flex-wrap items-center gap-3">
+          {slug && (
+            <Link
+              href={`/projects/${slug}`}
+              aria-label={`${p.name} case study`}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-white dark:bg-zinc-950 px-3 py-1.5 text-xs font-semibold text-foreground shadow-sm transition-colors hover:bg-zinc-50 dark:hover:bg-zinc-900"
+            >
+              <ArrowUpRight className="h-3.5 w-3.5" />
+              Details
+            </Link>
+          )}
           {p.link && (
             <a
               href={p.link}

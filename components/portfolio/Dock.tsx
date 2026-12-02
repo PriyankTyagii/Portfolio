@@ -1,6 +1,6 @@
 "use client"
 
-import { useRef, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { useTheme } from "next-themes"
 import {
   motion,
@@ -80,6 +80,11 @@ export default function Dock() {
   const mouseX = useMotionValue(Infinity)
   const { resolvedTheme, setTheme } = useTheme()
   const [hovered, setHovered] = useState<string | null>(null)
+  // The theme is only known in the browser; render a neutral icon until mounted so the
+  // server HTML matches the first client render (avoids a hydration mismatch).
+  const [mounted, setMounted] = useState(false)
+  useEffect(() => setMounted(true), [])
+  const isDark = mounted && resolvedTheme === "dark"
 
   return (
     <div className="fixed bottom-6 left-0 right-0 z-50 flex justify-center pointer-events-none">
@@ -124,11 +129,11 @@ export default function Dock() {
             mouseX={mouseX}
             type="button"
             aria-label="Toggle theme"
-            onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
+            onClick={() => setTheme(isDark ? "light" : "dark")}
             onHoverStart={() => setHovered("Toggle theme")}
             onHoverEnd={() => setHovered((l) => (l === "Toggle theme" ? null : l))}
           >
-            {resolvedTheme === "dark" ? <Sun size={18} /> : <Moon size={18} />}
+            {isDark ? <Sun size={18} /> : <Moon size={18} />}
           </DockButton>
           {hovered === "Toggle theme" && (
             <motion.span
