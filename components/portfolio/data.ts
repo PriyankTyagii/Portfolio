@@ -17,8 +17,8 @@ export const PROFILE = {
 }
 
 export const PROFILE_STATS = [
-  { label: "10+ hackathon wins", color: "#c084fc" },
-  { label: "2 patents filed", color: "#22d3ee" },
+  { label: "15+ hackathon placements (6 wins)", color: "#c084fc" },
+  { label: "2 patents", color: "#22d3ee" },
   { label: "5+ products live", color: "#34d399" },
 ]
 
@@ -27,38 +27,61 @@ export const TECH_GROUPS = [
   {
     label: "AI & Machine Learning",
     items: [
-      { name: "LangChain", color: "#c084fc" },
-      { name: "RAG / Vector DBs", color: "#f472b6" },
-      { name: "OpenAI API", color: "#38bdf8" },
+      { name: "LLM APIs (OpenAI, Groq)", color: "#38bdf8" },
+      { name: "Prompting & LLM Evals", color: "#c084fc" },
+      { name: "RAG", color: "#f472b6" },
+      { name: "Embeddings & Vector Search (FAISS)", color: "#f472b6" },
       { name: "HuggingFace", color: "#facc15" },
-      { name: "PyTorch", color: "#fb923c" },
       { name: "TensorFlow", color: "#fb923c" },
     ],
   },
   {
-    label: "Languages & Frameworks",
+    label: "Languages",
     items: [
-      { name: "TypeScript", color: "#60a5fa" },
       { name: "Python", color: "#facc15" },
-      { name: "Next.js", color: "#f4f4f5" },
-      { name: "React", color: "#22d3ee" },
-      { name: "FastAPI", color: "#34d399" },
-      { name: "Node.js", color: "#4ade80" },
-      { name: "Tailwind CSS", color: "#22d3ee" },
+      { name: "TypeScript", color: "#60a5fa" },
+      { name: "JavaScript", color: "#facc15" },
+      { name: "Dart", color: "#38bdf8" },
+      { name: "SQL", color: "#a1a1aa" },
+      { name: "C++", color: "#60a5fa" },
     ],
   },
   {
-    label: "Data, Cloud & DevOps",
+    label: "Mobile & Frontend",
     items: [
+      { name: "Flutter", color: "#38bdf8" },
+      { name: "HealthKit", color: "#f87171" },
+      { name: "React", color: "#22d3ee" },
+      { name: "Next.js", color: "#f4f4f5" },
+      { name: "Tailwind CSS", color: "#22d3ee" },
+      { name: "React Query", color: "#f87171" },
+    ],
+  },
+  {
+    label: "Backend & Data",
+    items: [
+      { name: "Spring Boot", color: "#4ade80" },
+      { name: "FastAPI", color: "#34d399" },
+      { name: "Node.js", color: "#4ade80" },
+      { name: "Hono", color: "#fb923c" },
+      { name: "REST & WebSockets", color: "#a1a1aa" },
       { name: "PostgreSQL", color: "#60a5fa" },
       { name: "MongoDB", color: "#4ade80" },
       { name: "Redis", color: "#f87171" },
-      { name: "Firebase", color: "#facc15" },
+    ],
+  },
+  {
+    label: "Growth & Cloud",
+    items: [
+      { name: "Firebase Analytics", color: "#facc15" },
+      { name: "BigQuery", color: "#60a5fa" },
+      { name: "ASO", color: "#c084fc" },
+      { name: "Subscriptions", color: "#34d399" },
       { name: "Docker", color: "#38bdf8" },
-      { name: "Kubernetes", color: "#60a5fa" },
+      { name: "GitHub Actions", color: "#a1a1aa" },
       { name: "AWS", color: "#fb923c" },
       { name: "GCP", color: "#34d399" },
-      { name: "GitHub Actions", color: "#a1a1aa" },
+      { name: "Vercel", color: "#f4f4f5" },
     ],
   },
 ]
@@ -66,9 +89,20 @@ export const TECH_GROUPS = [
 export const PROJECTS = [
   {
     index: "01",
+    name: "Janam",
+    desc: "Hands-free, voice-first partograph for nurses in Indian labour rooms. The nurse speaks in any of 22 Indian languages; Janam extracts the readings, plots the WHO partograph, says it back, and raises spoken alerts plus a doctor push when a reading crosses a clinical threshold.",
+    tags: ["React", "TypeScript", "Voice AI", "LLMs"],
+    link: "https://priyanktyagii.github.io/janam/",
+    github: "https://github.com/PriyankTyagii/janam",
+    status: "Live",
+    accent: "#c2185b",
+    thumb: "/janam.png" as string | null,
+  },
+  {
+    index: "02",
     name: "AI Customer Support System",
-    desc: "Agentic AI backend with a clean React frontend — multi-agent orchestration, per-user data isolation, auth, and database-backed tools. Agents act on real orders, invoices, and refunds with live streaming UX.",
-    tags: ["Agentic AI", "Next.js", "React", "LLMs"],
+    desc: "Turborepo monorepo (Hono API + React/Vite) with streamed LLM responses and full conversation history, routing inbound messages to specialised support, orders, and billing modules.",
+    tags: ["Hono", "React", "PostgreSQL", "Prisma", "Turborepo"],
     link: "https://ai-powered-customer-support-system-sigma.vercel.app/",
     github: "https://github.com/PriyankTyagii/AI-powered-customer-support-system",
     status: "Live",
@@ -76,7 +110,7 @@ export const PROJECTS = [
     thumb: "/ai-customer-support-system.png" as string | null,
   },
   {
-    index: "02",
+    index: "03",
     name: "AI Assessment Creator",
     desc: "AI-powered exam paper generator for teachers — a form kicks off a background job that calls Groq, validates the structured output, and streams progress over WebSocket to a downloadable PDF.",
     tags: ["Next.js", "Express", "BullMQ", "Groq"],
@@ -87,7 +121,7 @@ export const PROJECTS = [
     thumb: "/ai-assessment-creator.png" as string | null,
   },
   {
-    index: "03",
+    index: "04",
     name: "Fashion Visual Search AI",
     desc: "Visual similarity engine indexing 17K+ fashion items with ResNet50 embeddings in ChromaDB. 0.85 precision@10; doubled user engagement in testing.",
     tags: ["TensorFlow", "ResNet50", "ChromaDB", "Streamlit"],
@@ -98,7 +132,7 @@ export const PROJECTS = [
     thumb: "/fashion-search-visual-engine.jpg" as string | null,
   },
   {
-    index: "04",
+    index: "05",
     name: "Events Platform",
     desc: "Full-stack event discovery: multi-source scraping on Vercel Cron every 6 hours, a Phi-3 powered assistant, Firestore persistence, and a Google OAuth admin panel.",
     tags: ["Next.js", "Firebase", "HuggingFace", "TypeScript"],
@@ -109,10 +143,10 @@ export const PROJECTS = [
     thumb: "/events-platform.png" as string | null,
   },
   {
-    index: "05",
+    index: "06",
     name: "ComponentForge",
-    desc: "Plain English → production Angular components. Generates TypeScript + HTML + SCSS in under 5 seconds with design-system enforcement and self-correction loops.",
-    tags: ["Groq", "Llama 3.3", "Next.js", "TypeScript"],
+    desc: "Plain English → production Angular components in under 5 seconds. Enforces design-system tokens through a 7-rule static linter and sanitises inputs to block injection attacks.",
+    tags: ["Python", "Next.js", "Groq", "Vercel"],
     link: "https://component-forge-beige.vercel.app",
     github: "https://github.com/PriyankTyagii/ComponentForge",
     status: "Live",
@@ -120,7 +154,7 @@ export const PROJECTS = [
     thumb: "/componentforge.png" as string | null,
   },
   {
-    index: "06",
+    index: "07",
     name: "Spacioo",
     desc: "Cross-platform disk cleaner that finds junk files, duplicates, and stale documents entirely on-device — OCR-powered categorization with zero cloud uploads.",
     tags: ["Electron", "Python", "OCR", "Privacy-first"],
@@ -131,7 +165,7 @@ export const PROJECTS = [
     thumb: "/spacioo.png" as string | null,
   },
   {
-    index: "07",
+    index: "08",
     name: "ZedBlock",
     desc: "Blockchain node with hardware-accelerated AES-CBC + SHA-256 on a Zynq-7000 SoC — 2× the throughput of the software path. Proof I can go as low-level as the problem demands.",
     tags: ["C", "FPGA", "Cryptography"],
@@ -146,16 +180,18 @@ export const GITHUB_USERNAME = "PriyankTyagii"
 
 export const EXPERIENCE = [
   {
-    role: "Full Stack Developer",
-    company: "Peak Routine",
+    role: "Founding Engineer",
+    company: "PeakRoutine",
     logo: "/logos/peak-routine.png",
     location: "Remote",
     accent: "#38bdf8",
     period: "Mar 2026 — Present",
     points: [
-      "Raised user retention from 20% to 45% by building a gamification system end to end — Spring Boot backend and Dart/Flutter iOS frontend — with streaks, rewards, and progress tracking that reinforce daily habits.",
-      "Engineered a health-correlation feature that models user metrics as a graph of nodes and surfaces relationships between them (e.g., sleep, activity, nutrition), turning raw tracking data into personalized, actionable insights.",
-      "Boosted user engagement by 250% by designing and shipping a conversion-focused React/Next.js landing page, turning product positioning into a fast, responsive UI with clear calls-to-action.",
+      "Built a gamification layer end to end (Spring Boot + Flutter) to drive daily return visits: daily score engine, streaks, XP and levels, badges, and a 30-day consistency calendar. Kept streaks accurate by fixing a date-range bug that silently dropped days and adding tests on a real MongoDB.",
+      "Delivered AI coaching with no model-generated numbers: an LLM coach that answers with charts of users' own data (the model picks the query, code fills every value). Also shipped chat-based meal logging.",
+      "Turned raw sleep, activity, nutrition, and glucose data into daily plain-language insights with a cross-domain pattern engine on HealthKit background sync.",
+      "Set up data-driven experimentation with an analytics layer (event catalog, user segments, feature flags, Firebase → BigQuery export), and shipped Apple subscriptions with a 14-day trial and free-tier quota.",
+      "Generated ~21K views in 48h and ~48 requests to try the app through Reddit community launches; reduced onboarding friction by cutting questions the backend never used.",
     ],
   },
   {
@@ -166,21 +202,20 @@ export const EXPERIENCE = [
     accent: "#34d399",
     period: "Sept 2025 — Feb 2026",
     points: [
-      "Built a FastAPI + Firebase + ResNet50 pipeline processing 10K+ crop images/day — +25% accuracy, −35% latency.",
-      "Scaled a multi-tenant SaaS with RBAC & i18n to 5K+ concurrent users while cutting API latency 40%.",
-      "Set up CI/CD with GitHub Actions + Docker — deployment time down 60%.",
+      "Built a document-QA feature (FAISS retrieval + GPT-4) reaching 89% accuracy on a 200-question evaluation set.",
+      "Shipped FastAPI services including a real-time ML inference endpoint, and cut API latency 40% in a multi-tenant Next.js app through profiling and Redis caching.",
+      "Set up Docker + GitHub Actions CI/CD.",
     ],
   },
   {
     role: "Research Intern",
     company: "IIT Roorkee",
     logo: "/logos/iit-roorkee.svg",
-    location: "On-site",
+    location: "On-site · Roorkee",
     accent: "#60a5fa",
-    period: "Apr 2025 — Sept 2025",
+    period: "Apr 2025 — Aug 2025",
     points: [
-      "Built an AI-powered blockchain consensus layer with ML-based validator selection — +30% throughput, −20% latency.",
-      "Accelerated the cryptography path (SHA-256/AES) 2× as part of the research prototype.",
+      "Replaced static validator selection in a blockchain consensus protocol with a gradient-boosted ML model, improving throughput by 30% on a 20-node testnet.",
     ],
   },
   {
@@ -204,7 +239,7 @@ export const EDUCATION = [
     logo: "/logos/coer.jpg",
     location: "Roorkee",
     accent: "#facc15",
-    period: "Expected May 2026",
+    period: "May 2026",
     points: [
       "CGPA 7.8 / 10 — coursework in DSA, OS, DBMS, Computer Networks, Machine Learning.",
     ],
@@ -212,10 +247,10 @@ export const EDUCATION = [
 ]
 
 export const WINS = [
-  { icon: "trophy", accent: "#facc15", title: "IIT InnoWave", desc: "Winner — national innovation competition at IIT for an AI-powered solution." },
-  { icon: "target", accent: "#f87171", title: "10+ Hackathon Wins", desc: "National & international — incl. 2nd place AlgoVerse (Microsoft × HackWithIndia)." },
-  { icon: "scroll", accent: "#c084fc", title: "2 Patents Filed", desc: "AI and IoT innovations under review at the Indian Patent Office." },
-  { icon: "lightbulb", image: "/google-gemini.svg", accent: "#4285F4", title: "Google Gemini Campus Ambassador", desc: "Selected from a pool of 30,000+ applicants." },
+  { icon: "target", accent: "#f87171", title: "15+ Hackathon Placements (6 Wins)", desc: "Winner – Hack The Future 2.0 (Tula's Institute, Sep 2025); 2nd – AlgoVerse (Microsoft · HackWithIndia–IGDTUW, Jul 2025); 2nd – INNOWAVE (IIT Roorkee, Mar 2025)." },
+  { icon: "scroll", accent: "#c084fc", title: "2 Patents", desc: "Green Nest (AI-driven smart agriculture) and an AI-powered IoT smart dustbin." },
+  { icon: "lightbulb", image: "/google-gemini.svg", accent: "#4285F4", title: "Google Gemini Campus Ambassador", desc: "Selected from 30,000+ applicants." },
+  { icon: "trophy", accent: "#facc15", title: "400+ LeetCode Problems", desc: "Solved on LeetCode as ongoing data structures and algorithms practice." },
   { icon: "lightbulb", image: "/google-cloud.svg", accent: "#4285F4", title: "GCP Arcade Champion", desc: "Top performer in Google Cloud competitive skill challenges." },
   {
     icon: "lightbulb",

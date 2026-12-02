@@ -20,9 +20,9 @@ const inriaSerif = Inria_Serif({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: 'Priyank Tyagi | Developer',
+  title: 'Priyank Tyagi | AI-Native Full-Stack Engineer',
   description:
-    'Full-stack developer and AI-native engineer with experience in frontend, backend, and AI integrations.',
+    'AI-native full-stack engineer and Founding Engineer at PeakRoutine. I ship AI products end to end: mobile, backend, LLM features and growth.',
   generator: 'Next.js',
   alternates: {
     canonical: '/',
@@ -33,15 +33,15 @@ export const metadata: Metadata = {
     apple: '/favicon.png',
   },
   openGraph: {
-    title: 'Priyank Tyagi | Developer',
-    description: 'Full-stack developer and AI-native engineer with experience in frontend, backend, and AI integrations.',
+    title: 'Priyank Tyagi | AI-Native Full-Stack Engineer',
+    description: 'AI-native full-stack engineer and Founding Engineer at PeakRoutine. I ship AI products end to end: mobile, backend, LLM features and growth.',
     type: 'website',
     url: SITE_URL,
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Priyank Tyagi | Developer',
-    description: 'Full-stack developer and AI-native engineer with experience in frontend, backend, and AI integrations.',
+    title: 'Priyank Tyagi | AI-Native Full-Stack Engineer',
+    description: 'AI-native full-stack engineer and Founding Engineer at PeakRoutine. I ship AI products end to end: mobile, backend, LLM features and growth.',
   },
 }
 

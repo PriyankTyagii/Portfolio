@@ -29,5 +29,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.8,
     },
+    {
+      url: `${SITE_URL}/privacy`,
+      lastModified: lastGitCommitDate('app/privacy/page.tsx'),
+      changeFrequency: 'yearly',
+      priority: 0.3,
+    },
+    {
+      url: `${SITE_URL}/terms`,
+      lastModified: lastGitCommitDate('app/terms/page.tsx'),
+      changeFrequency: 'yearly',
+      priority: 0.3,
+    },
   ]
 }

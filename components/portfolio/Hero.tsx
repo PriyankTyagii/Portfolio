@@ -30,7 +30,7 @@ export default function Hero() {
           <Highlight color="blue" delay={0.15}>
             AI-native engineer
           </Highlight>{" "}
-          who turns ideas into production-grade AI products — from Next.js/React frontends to
+          who turns ideas into production-grade AI products — from iOS apps and Next.js/React frontends to
           FastAPI backends, LLM agents, and RAG pipelines. I also build voice AI pipelines,
           developer tools, and contribute to open-source projects.
         </p>
