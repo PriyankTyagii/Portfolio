@@ -89,6 +89,17 @@ export const TECH_GROUPS = [
 export const PROJECTS = [
   {
     index: "01",
+    name: "Janam",
+    desc: "Hands-free, voice-first partograph for nurses in Indian labour rooms. The nurse speaks in any of 22 Indian languages; Janam extracts the readings, plots the WHO partograph, says it back, and raises spoken alerts plus a doctor push when a reading crosses a clinical threshold.",
+    tags: ["React", "TypeScript", "Voice AI", "LLMs"],
+    link: "https://priyanktyagii.github.io/janam/",
+    github: "https://github.com/PriyankTyagii/janam",
+    status: "Live",
+    accent: "#c2185b",
+    thumb: "/janam.png" as string | null,
+  },
+  {
+    index: "02",
     name: "AI Customer Support System",
     desc: "Turborepo monorepo (Hono API + React/Vite) with streamed LLM responses and full conversation history, routing inbound messages to specialised support, orders, and billing modules.",
     tags: ["Hono", "React", "PostgreSQL", "Prisma", "Turborepo"],
@@ -99,7 +110,7 @@ export const PROJECTS = [
     thumb: "/ai-customer-support-system.png" as string | null,
   },
   {
-    index: "02",
+    index: "03",
     name: "AI Assessment Creator",
     desc: "AI-powered exam paper generator for teachers — a form kicks off a background job that calls Groq, validates the structured output, and streams progress over WebSocket to a downloadable PDF.",
     tags: ["Next.js", "Express", "BullMQ", "Groq"],
@@ -110,7 +121,7 @@ export const PROJECTS = [
     thumb: "/ai-assessment-creator.png" as string | null,
   },
   {
-    index: "03",
+    index: "04",
     name: "Fashion Visual Search AI",
     desc: "Visual similarity engine indexing 17K+ fashion items with ResNet50 embeddings in ChromaDB. 0.85 precision@10; doubled user engagement in testing.",
     tags: ["TensorFlow", "ResNet50", "ChromaDB", "Streamlit"],
@@ -121,7 +132,7 @@ export const PROJECTS = [
     thumb: "/fashion-search-visual-engine.jpg" as string | null,
   },
   {
-    index: "04",
+    index: "05",
     name: "Events Platform",
     desc: "Full-stack event discovery: multi-source scraping on Vercel Cron every 6 hours, a Phi-3 powered assistant, Firestore persistence, and a Google OAuth admin panel.",
     tags: ["Next.js", "Firebase", "HuggingFace", "TypeScript"],
@@ -132,7 +143,7 @@ export const PROJECTS = [
     thumb: "/events-platform.png" as string | null,
   },
   {
-    index: "05",
+    index: "06",
     name: "ComponentForge",
     desc: "Plain English → production Angular components in under 5 seconds. Enforces design-system tokens through a 7-rule static linter and sanitises inputs to block injection attacks.",
     tags: ["Python", "Next.js", "Groq", "Vercel"],
@@ -143,7 +154,7 @@ export const PROJECTS = [
     thumb: "/componentforge.png" as string | null,
   },
   {
-    index: "06",
+    index: "07",
     name: "Spacioo",
     desc: "Cross-platform disk cleaner that finds junk files, duplicates, and stale documents entirely on-device — OCR-powered categorization with zero cloud uploads.",
     tags: ["Electron", "Python", "OCR", "Privacy-first"],
@@ -154,7 +165,7 @@ export const PROJECTS = [
     thumb: "/spacioo.png" as string | null,
   },
   {
-    index: "07",
+    index: "08",
     name: "ZedBlock",
     desc: "Blockchain node with hardware-accelerated AES-CBC + SHA-256 on a Zynq-7000 SoC — 2× the throughput of the software path. Proof I can go as low-level as the problem demands.",
     tags: ["C", "FPGA", "Cryptography"],
