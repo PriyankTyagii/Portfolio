@@ -4,7 +4,7 @@ import { EMAIL } from "@/components/portfolio/data"
 import { SITE_URL } from "@/lib/site"
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Priyank Tyagi",
+  title: "Privacy Policy",
   description: "What this portfolio collects, why, and who processes it.",
   alternates: { canonical: "/privacy" },
 }

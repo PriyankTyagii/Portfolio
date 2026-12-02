@@ -5,7 +5,7 @@ import { EMAIL } from "@/components/portfolio/data"
 import { SITE_URL } from "@/lib/site"
 
 export const metadata: Metadata = {
-  title: "Terms and Conditions | Priyank Tyagi",
+  title: "Terms and Conditions",
   description: "The terms for using this portfolio site and its content.",
   alternates: { canonical: "/terms" },
 }

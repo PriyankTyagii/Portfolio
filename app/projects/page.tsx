@@ -4,11 +4,12 @@ import { ArrowLeft } from "lucide-react"
 import { Reveal } from "@/components/portfolio/ui"
 import ProjectCard from "@/components/portfolio/ProjectCard"
 import Dock from "@/components/portfolio/Dock"
+import { ProjectsStructuredData } from "@/components/portfolio/StructuredData"
 import { PROJECTS } from "@/components/portfolio/data"
 
 export const metadata: Metadata = {
-  title: "All Projects | Priyank Tyagi",
-  description: "Everything I've shipped — full-stack apps, AI pipelines, and research prototypes.",
+  title: "Projects",
+  description: "Projects by Priyank Tyagi: Janam, AI Customer Support System, ComponentForge and more. Full-stack apps, AI pipelines and research prototypes.",
   alternates: {
     canonical: "/projects",
   },
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
 export default function AllProjectsPage() {
   return (
     <>
+      <ProjectsStructuredData />
       <main className="flex min-h-screen flex-col bg-background pb-16">
         <Reveal y={-6}>
           <section className="max-w-3xl mx-auto px-6 w-full py-8 md:py-10 flex flex-col gap-6 pt-16 md:pt-20">

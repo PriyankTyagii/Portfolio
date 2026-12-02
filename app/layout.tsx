@@ -18,14 +18,47 @@ const inriaSerif = Inria_Serif({
   display: 'swap',
 })
 
+const TITLE = 'Priyank Tyagi | AI-Native Full-Stack Engineer'
+const DESCRIPTION =
+  'Priyank Tyagi is an AI-native full-stack engineer and Founding Engineer at PeakRoutine, shipping iOS apps, backends and LLM features end to end. Projects, experience and resume.'
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: 'Priyank Tyagi | AI-Native Full-Stack Engineer',
-  description:
-    'AI-native full-stack engineer and Founding Engineer at PeakRoutine. I ship AI products end to end: mobile, backend, LLM features and growth.',
+  title: {
+    default: TITLE,
+    template: '%s | Priyank Tyagi',
+  },
+  description: DESCRIPTION,
+  applicationName: 'Priyank Tyagi',
+  authors: [{ name: 'Priyank Tyagi', url: SITE_URL }],
+  creator: 'Priyank Tyagi',
+  publisher: 'Priyank Tyagi',
+  keywords: [
+    'Priyank Tyagi',
+    'Priyank Tyagi portfolio',
+    'Priyank Tyagi developer',
+    'AI-native engineer',
+    'full-stack engineer',
+    'Founding Engineer PeakRoutine',
+    'iOS developer',
+    'Flutter developer',
+    'LLM engineer',
+    'Roorkee',
+  ],
   generator: 'Next.js',
   alternates: {
     canonical: '/',
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
+    },
   },
   icons: {
     icon: '/favicon.png',
@@ -33,15 +66,21 @@ export const metadata: Metadata = {
     apple: '/favicon.png',
   },
   openGraph: {
-    title: 'Priyank Tyagi | AI-Native Full-Stack Engineer',
-    description: 'AI-native full-stack engineer and Founding Engineer at PeakRoutine. I ship AI products end to end: mobile, backend, LLM features and growth.',
-    type: 'website',
+    title: TITLE,
+    description: DESCRIPTION,
+    type: 'profile',
+    firstName: 'Priyank',
+    lastName: 'Tyagi',
+    username: 'PriyankTyagii',
     url: SITE_URL,
+    siteName: 'Priyank Tyagi',
+    locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Priyank Tyagi | AI-Native Full-Stack Engineer',
-    description: 'AI-native full-stack engineer and Founding Engineer at PeakRoutine. I ship AI products end to end: mobile, backend, LLM features and growth.',
+    title: TITLE,
+    description: DESCRIPTION,
+    creator: '@PriyankTya22652',
   },
 }
 
